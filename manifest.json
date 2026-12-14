@@ -1,0 +1,9 @@
+{
+  "name": "Mi Torneo",
+  "short_name": "Mi Torneo",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#07101d",
+  "theme_color": "#09111f",
+  "icons": []
+}
